@@ -7,6 +7,6 @@ https://bikub.com
 Totally free. no usage limit.
 
 Convert many types of documents:
-PDF, Word, Powerpoint to images.
+PDF, Word, PowerPoint to images.
 
-Create your slideshocs from images and powerpoint slides.
+Create your slideshows from images and powerpoint slides.
